@@ -87,10 +87,10 @@ A few looks need one more setting:
 
 ## Install
 
-Copy `ezshader-looks-1.2-1-any.pkg.tar.zst` into the `userdata` share, then run this on the cabinet:
+Copy `ezshader-looks-1.3-1-any.pkg.tar.zst` into the `userdata` share, then run this on the cabinet:
 
 ```
-pacman --noconfirm -U /userdata/ezshader-looks-1.2-1-any.pkg.tar.zst --overwrite 'userdata/*'
+pacman --noconfirm -U /userdata/ezshader-looks-1.3-1-any.pkg.tar.zst --overwrite 'userdata/*'
 ```
 
 Then open the system's advanced options or a game's own options, and choose a look under Shader Set.
